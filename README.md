@@ -1,4 +1,4 @@
-# Post Publish Writer
+# Obsidian Markdown Writer
 
 一个 Claude skill：把想法、提纲或初稿写成一篇 Obsidian 笔记，配合 [Post Publish](https://github.com/Larryxu001/post-publish) 插件，就能连同图片写进公众号、X 文章、知乎、小红书、微博、今日头条、掘金、Substack、币安广场的草稿。
 
@@ -14,10 +14,10 @@ A Claude skill that turns an idea, outline or draft into an Obsidian note ready 
 
 ## 安装
 
-**Claude Code**：把整个文件夹放到 `~/.claude/skills/post-publish-writer/`。
+**Claude Code**：把整个文件夹放到 `~/.claude/skills/obsidian-markdown-writer/`。
 
 ```bash
-git clone https://github.com/Larryxu001/post-publish-writer ~/.claude/skills/post-publish-writer
+git clone https://github.com/Larryxu001/Obsidian-Markdown-Writer ~/.claude/skills/obsidian-markdown-writer
 ```
 
 **Claude 应用**：在 Settings → Capabilities → Skills 上传这个文件夹的 zip。
